@@ -31,6 +31,8 @@ RFM scoring and K-Means clustering to segment customers and recommend targeted m
 ### [Building a Data Warehouse | SSIS-SQL](https://github.com/duon97/SSIS--Build-Data-Warehouse)
 Build a Customer Attrition Data Warehouse using a Star Schema architecture to support analytics and reporting
 
+### [EDA & Data Wrangling-E-Wallet Comppany | Python](https://github.com/duon97/Python---EDA-and-Data-Wragling/tree/main)
+Handled missing values, nulls and duplicates, and merged the payment and product tables. Then answered six business questions on product volume, team performance, refunds and transaction types to draw insights
 ## 🛠️ Technical Skills
 
 - Languages & Tools: SQL, Python (Pandas, Jupyter), Power BI (DAX, Power Query), Excel
